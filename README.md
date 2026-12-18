@@ -158,15 +158,9 @@ The app opens in your browser.
 
 ---
 
-## 🙏 Credits
-
-Based on the tutorial **Build a Multi-Agent AI Research System with LangChain (Full Project)** by *Sheryians AI School*: [Watch on YouTube](YOUR_YOUTUBE_LINK_HERE)
-
----
-
 ## 👤 Author
 
-**Pratik Shivaji Chavan**
+**Pratik Chavan**
 GitHub: [@iampratikx](https://github.com/iampratikx) · LinkedIn: [iampratikx](https://www.linkedin.com/in/iampratikx/)
 
 ⭐ If you found this project useful, consider giving it a star!
